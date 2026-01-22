@@ -46,7 +46,7 @@ void AudioDestinationNode::renderAudio(
     destinationBus->copy(processedBus.get());
   }
 
-  destinationBus->normalize();
+  // destinationBus->normalize();  // Disabled: causes unintended loudness changes in A/B comparison
 
   currentSampleFrame_ += numFrames;
 }
